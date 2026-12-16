@@ -86,7 +86,7 @@
     "partysocket": "^1.1.18",
     "pluralize": "^8.0.0",
     "probe-image-size": "^7.2.3",
-    "raw-body": "^3.0.2",
+    "raw-body": "^4.0.0",
     "react": "^19.2.5",
     "react-aria": "^3.48.0",
     "react-dom": "^19.2.5",
