@@ -85,7 +85,7 @@
     "oauth": "^0.10.2",
     "partysocket": "^1.1.18",
     "pluralize": "^8.0.0",
-    "probe-image-size": "^7.2.3",
+    "probe-image-size": "^7.5.0",
     "raw-body": "^3.0.2",
     "react": "^19.2.5",
     "react-aria": "^3.48.0",
